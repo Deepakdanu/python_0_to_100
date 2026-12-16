@@ -21,3 +21,19 @@ def home():
         html += f"<p>{task[i]}"
         html += f"<a href='{link}'>X</a></p>"
     return html
+
+@app.route("/add", methods = ["POST"])
+def add():
+    task = request.form["task"]
+    if task != "":
+        task.append(escape(task))
+    return redirect("/")
+
+@app.route("/delete/<int:i>")
+def delete(i):
+    if i< len (task):
+        task.pop(i)
+
+    return redirect("/")
+
+app.run(debug=True)
