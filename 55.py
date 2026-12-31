@@ -12,6 +12,6 @@ def comput_hcf(x,y):
         return hcf
 
 num1 = int(input("enter a no1:"))
-num2 = int(input("enter a no2:"))
+num2 = int(input("enter a no2:5"))
 
 print("The hcf is :" , comput_hcf(num1,num2))
